@@ -44,14 +44,14 @@ const manav = {
 
 | Feature | What it does |
 |:--|:--|
-| **[Learn with Leo](https://www.cvmind.in/ai-tutor)** ![new](https://img.shields.io/badge/new-03C39A?style=flat-square) | AI tutor for DSA & placement prep — Leo explains one topic out loud while drawing the code and diagrams live, with quick checkpoints. 1 free lesson a day |
-| **Interview Prep** | Practise what you just learned before the real interview |
 | **Leo, the AI assistant** | Ask in plain language — Leo scores your resume, tailors it to a job post, writes the cover letter and finds openings |
 | **Free ATS resume checker** | Instant 0–100 score with keyword gaps, formatting issues and AI fix suggestions |
 | **AI Fix Resume** | Rewrites your resume with the fixes, lets you polish it in the in-app editor, then download PDF / DOCX |
 | **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every job description |
 | **Cover letters & Job Finder** | Everything you need to actually hit "apply" |
+| **Interview Prep** | Practise for the real interview with AI |
 | **Career blog** | Guides on ATS resumes, keywords, interview answers, fresher tips and LinkedIn |
+| **Learn with Leo** ![in development](https://img.shields.io/badge/in_development-0B1B2E?style=flat-square) | Coming next: an AI tutor for DSA & placement prep that explains one topic out loud while drawing the code and diagrams live |
 
 <p align="center">
   <a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/Try_CVMind_free-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind free" /></a>
@@ -86,7 +86,7 @@ const manav = {
 <td colspan="2" valign="top">
 
 ### [CVMind](https://www.cvmind.in)
-AI career platform — ATS scoring, resume tailoring, cover letters, job search and now **Learn with Leo**, an AI tutor that teaches DSA while it draws.
+AI career platform — ATS scoring, resume tailoring, cover letters and job search. Next up: **Learn with Leo**, an AI tutor that teaches DSA while it draws (in development).
 
 `Generative AI` `SaaS` `EdTech` `Founder`
 
