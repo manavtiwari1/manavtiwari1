@@ -1,27 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="ftitle">
-  <title id="ftitle">Thanks for stopping by</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="ft">
+  <title id="ft">Thanks for stopping by</title>
   <defs>
-    <linearGradient id="fw1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#03C39A" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#3B82F6" stop-opacity=".35"/>
-    </linearGradient>
-    <linearGradient id="fw2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0B1B2E"/>
-      <stop offset="1" stop-color="#050E19"/>
-    </linearGradient>
-    <clipPath id="fclip"><rect width="1200" height="150" rx="28"/></clipPath>
+    <clipPath id="fc"><rect width="1200" height="132" rx="18"/></clipPath>
+    <clipPath id="cmdClip"><rect x="224.0" y="30" width="0" height="34">
+      <animate attributeName="width" values="0.0;12.0;24.0;36.0;48.0;60.0;72.0;84.0;96.0;108.0;120.0;132.0;144.0;156.0;168.0;180.0;192.0;204.0;216.0;228.0;240.0;252.0;264.0" dur="1.32s" begin="0.6s" calcMode="discrete" fill="freeze"/>
+    </rect></clipPath>
   </defs>
   <style>
-    @keyframes drift{to{transform:translateX(-600px)}}
-    @keyframes driftSlow{to{transform:translateX(-400px)}}
-    .w1{animation:drift 14s linear infinite}
-    .w2{animation:driftSlow 9s linear infinite}
-    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes show{to{opacity:1}}
+    @keyframes hide{to{opacity:0}}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .reply{opacity:0;animation:show 0s linear 2.27s forwards}
+    .c1{animation:hide 0s linear 2.27s forwards}
+    .c2{opacity:0;animation:show 0s linear 2.27s forwards, blink 1.05s step-end 2.27s infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}.reply{opacity:1}}
   </style>
-  <g clip-path="url(#fclip)">
-  <g class="w1"><path d="M0 52 Q150.0 36 300.0 52 Q450.0 68 600.0 52 Q750.0 36 900.0 52 Q1050.0 68 1200.0 52 Q1350.0 36 1500.0 52 Q1650.0 68 1800.0 52 V150 H0 Z" fill="url(#fw1)"/></g>
-  <g class="w2"><path d="M0 66 Q100.0 56 200.0 66 Q300.0 76 400.0 66 Q500.0 56 600.0 66 Q700.0 76 800.0 66 Q900.0 56 1000.0 66 Q1100.0 76 1200.0 66 Q1300.0 56 1400.0 66 Q1500.0 76 1600.0 66 V150 H0 Z" fill="url(#fw2)"/>
-    <path d="M0 66 Q100.0 56 200.0 66 Q300.0 76 400.0 66 Q500.0 56 600.0 66 Q700.0 76 800.0 66 Q900.0 56 1000.0 66 Q1100.0 76 1200.0 66 Q1300.0 56 1400.0 66 Q1500.0 76 1600.0 66" fill="none" stroke="#03C39A" stroke-opacity=".6" stroke-width="1.5"/></g>
-  <text x="600.0" y="118" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#9FB6CC">thanks for stopping by <tspan fill="#03C39A">✦</tspan> let's build something people love</text>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="132" fill="#0C1724"/>
+    <text x="32" y="56" font-size="20" xml:space="preserve"><tspan fill="#03C39A">manav@cvmind</tspan><tspan fill="#7F9BB8">:</tspan><tspan fill="#82AAFF">~</tspan><tspan fill="#7F9BB8">$ </tspan></text>
+    <text x="224.0" y="56" font-size="20" fill="#E6EEF6" textLength="264.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#cmdClip)">git push origin dreams</text>
+    <rect x="226.0" y="38" width="11" height="23" rx="1.5" fill="#03C39A" class="c1">
+      <animate attributeName="x" values="226.0;238.0;250.0;262.0;274.0;286.0;298.0;310.0;322.0;334.0;346.0;358.0;370.0;382.0;394.0;406.0;418.0;430.0;442.0;454.0;466.0;478.0;490.0" dur="1.32s" begin="0.6s" calcMode="discrete" fill="freeze"/>
+    </rect>
+    <text x="32" y="96" font-size="20" class="reply"><tspan fill="#03C39A">✓</tspan><tspan fill="#9FB6CC"> thanks for stopping by — let's build something people love</tspan></text>
+    <rect x="764.0" y="78" width="11" height="23" rx="1.5" fill="#03C39A" class="c2"/>
   </g>
+  <rect x=".75" y=".75" width="1198.5" height="130.5" rx="17.5" fill="none" stroke="#1C2B3C" stroke-width="1.5"/>
 </svg>

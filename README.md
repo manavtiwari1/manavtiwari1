@@ -1,16 +1,16 @@
 <div align="center">
 
 <a href="https://manavtiwari.in">
-  <img src="./assets/header.svg" alt="Manav Tiwari — Founder & CEO of CVMind · full-stack & AI developer" width="100%" />
+  <img src="./assets/header.svg" alt="Manav Tiwari — Founder & CEO of CVMind. A code editor with his React component next to a live preview of his avatar." width="100%" />
 </a>
 
 <br />
 
-<a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/CVMind-Try_it_live-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind" /></a>
-<a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/Portfolio-manavtiwari.in-03C39A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1B2E" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoColor=white&labelColor=0B1B2E" alt="LinkedIn" /></a>
-<a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1B2E" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=manavtiwari1&label=Profile%20views&color=03C39A&style=for-the-badge" alt="Profile views" />
+<a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/CVMind-cvmind.in-03C39A?style=flat-square&labelColor=0B1B2E" alt="CVMind" /></a>
+<a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/Portfolio-manavtiwari.in-03C39A?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0B1B2E" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-Manav_Tiwari-0A66C2?style=flat-square&labelColor=0B1B2E" alt="LinkedIn" /></a>
+<a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/Email-tiwarimanav118@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1B2E" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=manavtiwari1&label=Profile%20views&color=03C39A&style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -44,11 +44,14 @@ const manav = {
 
 | Feature | What it does |
 |:--|:--|
+| 🎓 **[Learn with Leo](https://www.cvmind.in/ai-tutor)** ![new](https://img.shields.io/badge/new-03C39A?style=flat-square) | AI tutor for DSA & placement prep — Leo explains one topic out loud while drawing the code and diagrams live, with quick checkpoints. 1 free lesson a day |
+| 🎤 **Interview Prep** | Practise what you just learned before the real interview |
 | ✨ **Leo, the AI assistant** | Ask in plain language — Leo scores your resume, tailors it to a job post, writes the cover letter and finds openings |
-| 📊 **Free ATS resume score** | Compatibility score, keyword gaps, formatting issues and AI fix suggestions |
-| 🛠️ **AI Fix Resume** | Applies the fixes for you, then export to PDF / DOCX or keep editing in-app |
-| 🎯 **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every application |
+| 📊 **Free ATS resume checker** | Instant 0–100 score with keyword gaps, formatting issues and AI fix suggestions |
+| 🛠️ **AI Fix Resume** | Rewrites your resume with the fixes, lets you polish it in the in-app editor, then download PDF / DOCX |
+| 🎯 **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every job description |
 | ✉️ **Cover letters & 🔎 Job Finder** | Everything you need to actually hit "apply" |
+| 📰 **Career blog** | Guides on ATS resumes, keywords, interview answers, fresher tips and LinkedIn |
 
 <p align="center">
   <a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/Try_CVMind_free-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind free" /></a>
@@ -80,14 +83,16 @@ const manav = {
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🧠 [CVMind](https://www.cvmind.in)
-AI career platform — ATS scoring, resume tailoring, cover letters and job search, all guided by Leo.
+AI career platform — ATS scoring, resume tailoring, cover letters, job search and now **Learn with Leo**, an AI tutor that teaches DSA while it draws.
 
-`Generative AI` `SaaS` `Founder`
+`Generative AI` `SaaS` `EdTech` `Founder`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌌 [Code with Manav](https://manavtiwari.in)
@@ -96,40 +101,12 @@ My portfolio — a dark sci-fi Three.js experience with a React admin panel on M
 `React` `Three.js` `MongoDB Atlas`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎧 [Playlist Porter](https://github.com/manavtiwari1/claude-music-skills)
 Open-source Claude skills that move songs from YouTube & Spotify into Apple Music and Spotify playlists — no duplicates, original versions.
 
 `Claude Skills` `Automation` `Open source`
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 AI Study Assistant
-An AI-powered study companion built on the Claude API.
-
-`React` `Vite` `Node.js` `MongoDB` `Claude API`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 👁️ Face-Recognition Attendance
-Automated attendance that recognises faces and logs them — no roll call needed.
-
-`Python` `Flask` `OpenCV` `SQLite`
-
-</td>
-<td width="50%" valign="top">
-
-### 🖋️ InkCV
-A resume builder with a live A4 preview, three templates and auto-save in the browser.
-
-`JavaScript` `localStorage`
 
 </td>
 </tr>
@@ -168,9 +145,9 @@ A resume builder with a live A4 preview, three templates and auto-save in the br
 Building something in AI, careers or edtech? Want a website shipped? I'm always up for a chat.
 
 <p>
-  <a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/tiwarimanav118@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/manavtiwari.in-0B1B2E?style=for-the-badge&logo=googlechrome&logoColor=03C39A" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-Manav_Tiwari-0A66C2?style=flat-square&labelColor=0B1B2E" alt="LinkedIn" /></a>
+  <a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/Email-tiwarimanav118@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1B2E" alt="Email" /></a>
+  <a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/Website-manavtiwari.in-03C39A?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0B1B2E" alt="Website" /></a>
 </p>
 
 <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
