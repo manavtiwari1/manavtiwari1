@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Manav Tiwari</title>
+  <desc id="desc">Founder and CEO of CVMind. Full-stack and AI developer building AI that helps people grow their careers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050E19"/>
+      <stop offset="1" stop-color="#0B1B2E"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.12" cy="0.05" r="0.55">
+      <stop offset="0" stop-color="#03C39A" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#03C39A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.804" cy="0.500" r="0.32">
+      <stop offset="0" stop-color="#03C39A" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#3B82F6" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#03C39A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#03C39A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#C9FCEE"/>
+      <stop offset="1" stop-color="#03C39A"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03C39A" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#03C39A" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity=".5"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#03C39A" stroke-opacity=".07"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".15"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="380" fill="url(#gridFade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="380" rx="28"/></clipPath>
+    <clipPath id="typeClip">
+      <rect x="104" y="202" width="0" height="36">
+        <animate attributeName="width" values="0.0;13.2;26.4;39.6;52.8;66.0;79.2;92.4;105.6;118.8;132.0;145.2;158.4;171.6;184.8;198.0;211.2;224.4;237.6;250.8;264.0;277.2;290.4;303.6;316.8;330.0;343.2;356.4;369.6;382.8;396.0;409.2;422.4;435.6;448.8;462.0;475.2;488.4;501.6;514.8;528.0;541.2;554.4;567.6;580.8;594.0;607.2;620.4;633.6" dur="2.64s" begin="1.0s" calcMode="discrete" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+    .r1{animation-delay:.05s} .r2{animation-delay:.2s} .r3{animation-delay:.35s}
+    .r4{animation-delay:3.74s} .r5{animation-delay:3.84s}
+    .r6{animation-delay:3.94s} .r7{animation-delay:4.04s}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .cursor{animation:blink 1.05s step-end infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes spinBack{to{transform:rotate(-360deg)}}
+    .orbit{transform-origin:965px 190px}
+    .o1{animation:spin 48s linear infinite}
+    .o2{animation:spinBack 30s linear infinite}
+    .o3{animation:spin 18s linear infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:.75}50%{opacity:1}}
+    .breathe{animation:breathe 5s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+    .tw{animation:tw 3.2s ease-in-out infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="380" fill="url(#glowA)" class="breathe"/>
+    <rect width="1200" height="380" fill="url(#glowB)"/>
+    <circle cx="612" cy="54" r="1.6" fill="#E6FFF8" class="tw" style="animation-delay:0.0s"/><circle cx="760" cy="330" r="1.4" fill="#E6FFF8" class="tw" style="animation-delay:1.2s"/><circle cx="1150" cy="60" r="1.8" fill="#E6FFF8" class="tw" style="animation-delay:0.6s"/><circle cx="835" cy="70" r="1.2" fill="#E6FFF8" class="tw" style="animation-delay:2.0s"/><circle cx="1110" cy="330" r="1.5" fill="#E6FFF8" class="tw" style="animation-delay:1.6s"/><circle cx="540" cy="340" r="1.3" fill="#E6FFF8" class="tw" style="animation-delay:0.9s"/><circle cx="420" cy="40" r="1.2" fill="#E6FFF8" class="tw" style="animation-delay:2.4s"/><circle cx="1170" cy="200" r="1.2" fill="#E6FFF8" class="tw" style="animation-delay:0.3s"/>
+
+    <!-- orbit decoration -->
+    <g class="orbit o1">
+      <circle cx="965" cy="190" r="138" fill="none" stroke="#03C39A" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 11" stroke-linecap="round"/>
+      <circle cx="1078.0" cy="110.8" r="14.4" fill="#03C39A" fill-opacity=".18"/><circle cx="1078.0" cy="110.8" r="6" fill="#03C39A"/><circle cx="953.0" cy="327.5" r="10.8" fill="#E6FFF8" fill-opacity=".18"/><circle cx="953.0" cy="327.5" r="4.5" fill="#E6FFF8"/><circle cx="835.3" cy="142.8" r="12.0" fill="#3B82F6" fill-opacity=".18"/><circle cx="835.3" cy="142.8" r="5" fill="#3B82F6"/>
+    </g>
+    <g class="orbit o2">
+      <circle cx="965" cy="190" r="100" fill="none" stroke="#3B82F6" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="70 22" stroke-linecap="round"/>
+      <circle cx="1041.6" cy="254.3" r="10.8" fill="#5EEAD4" fill-opacity=".18"/><circle cx="1041.6" cy="254.3" r="4.5" fill="#5EEAD4"/><circle cx="900.7" cy="113.4" r="9.6" fill="#93C5FD" fill-opacity=".18"/><circle cx="900.7" cy="113.4" r="4" fill="#93C5FD"/>
+    </g>
+    <g class="orbit o3">
+      <circle cx="965" cy="190" r="70" fill="none" stroke="#03C39A" stroke-opacity=".55" stroke-width="2" stroke-dasharray="26 16" stroke-linecap="round"/>
+    </g>
+    <circle cx="965" cy="190" r="66" fill="url(#core)" class="breathe"/>
+    <circle cx="965" cy="190" r="48" fill="#08182A" stroke="#03C39A" stroke-width="2"/>
+    <text x="965" y="202" text-anchor="middle" class="sans" font-size="34" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">MT</text>
+
+    <!-- left column -->
+    <g class="rise r1">
+      <rect x="72" y="58" width="300" height="34" rx="17" fill="#03C39A" fill-opacity=".12" stroke="#03C39A" stroke-opacity=".45"/>
+      <circle cx="93" cy="75" r="5" fill="#03C39A" class="pulse"/>
+      <text x="108" y="80.5" class="sans" font-size="14" font-weight="700" letter-spacing="2.2" fill="#5EEAD4">FOUNDER &amp; CEO · CVMIND</text>
+    </g>
+    <g class="rise r2">
+      <text x="68" y="172" class="sans" font-size="78" font-weight="800" letter-spacing="-2" fill="url(#nameGrad)">Manav Tiwari</text>
+    </g>
+    <g class="rise r3">
+      <text x="74" y="228" class="mono" font-size="22" font-weight="700" fill="#03C39A">❯</text>
+    </g>
+    <text x="104" y="228" class="mono" font-size="22" fill="#D6E4F0" textLength="633.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeClip)">building AI that helps people grow their careers</text>
+    <rect x="106" y="209" width="11" height="24" rx="1.5" fill="#03C39A" class="cursor">
+      <animate attributeName="x" values="106.0;119.2;132.4;145.6;158.8;172.0;185.2;198.4;211.6;224.8;238.0;251.2;264.4;277.6;290.8;304.0;317.2;330.4;343.6;356.8;370.0;383.2;396.4;409.6;422.8;436.0;449.2;462.4;475.6;488.8;502.0;515.2;528.4;541.6;554.8;568.0;581.2;594.4;607.6;620.8;634.0;647.2;660.4;673.6;686.8;700.0;713.2;726.4;739.6" dur="2.64s" begin="1.0s" calcMode="discrete" fill="freeze"/>
+    </rect>
+    <g class="rise r4"><rect x="72" y="266" width="68" height="34" rx="17" fill="#03C39A" fill-opacity=".08" stroke="#03C39A" stroke-opacity=".45"/><text x="106.0" y="288" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#CFFAF0">MERN</text></g><g class="rise r5"><rect x="152" y="266" width="154" height="34" rx="17" fill="#03C39A" fill-opacity=".08" stroke="#03C39A" stroke-opacity=".45"/><text x="229.0" y="288" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#CFFAF0">Python · Flask</text></g><g class="rise r6"><rect x="318" y="266" width="146" height="34" rx="17" fill="#03C39A" fill-opacity=".08" stroke="#03C39A" stroke-opacity=".45"/><text x="391.0" y="288" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#CFFAF0">Generative AI</text></g><g class="rise r7"><rect x="476" y="266" width="163" height="34" rx="17" fill="#03C39A" fill-opacity=".08" stroke="#03C39A" stroke-opacity=".45"/><text x="557.5" y="288" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#CFFAF0">Code with Manav</text></g>
+
+    <text x="1160" y="352" text-anchor="end" class="mono" font-size="14" fill="#5B7590">cvmind.in · manavtiwari.in</text>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="378.5" rx="27.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</svg>

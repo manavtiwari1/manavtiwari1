@@ -1,0 +1,69 @@
+name: README cards
+
+# Regenerates the stats card, top-languages card and contribution snake
+# shown in README.md. Runs daily, on every push (except its own output),
+# and on demand from the Actions tab.
+on:
+  push:
+    paths-ignore:
+      - "profile/**"
+  schedule:
+    - cron: "17 3 * * *" # daily, ~08:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARD_THEME: "bg_color=30,050E19,0B1B2E&title_color=03C39A&icon_color=03C39A&text_color=C9D6E3&ring_color=03C39A&border_color=1E3A4C&border_radius=14"
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - run: mkdir -p profile
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&${{ env.CARD_THEME }}
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&${{ env.CARD_THEME }}
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?palette=github-light&color_snake=#03C39A&color_dots=#ebedf0,#b6efdf,#6bdcc0,#22c49b,#03936f
+            profile/snake-dark.svg?palette=github-dark&color_snake=#03C39A&color_dots=#161b22,#0b3b33,#086b58,#05a07f,#03C39A
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          if git diff --cached --quiet; then
+            echo "Cards unchanged"
+            exit 0
+          fi
+          git commit -m "chore: refresh README cards"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

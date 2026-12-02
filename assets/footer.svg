@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="ftitle">
+  <title id="ftitle">Thanks for stopping by</title>
+  <defs>
+    <linearGradient id="fw1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#03C39A" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1B2E"/>
+      <stop offset="1" stop-color="#050E19"/>
+    </linearGradient>
+    <clipPath id="fclip"><rect width="1200" height="150" rx="28"/></clipPath>
+  </defs>
+  <style>
+    @keyframes drift{to{transform:translateX(-600px)}}
+    @keyframes driftSlow{to{transform:translateX(-400px)}}
+    .w1{animation:drift 14s linear infinite}
+    .w2{animation:driftSlow 9s linear infinite}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#fclip)">
+  <g class="w1"><path d="M0 52 Q150.0 36 300.0 52 Q450.0 68 600.0 52 Q750.0 36 900.0 52 Q1050.0 68 1200.0 52 Q1350.0 36 1500.0 52 Q1650.0 68 1800.0 52 V150 H0 Z" fill="url(#fw1)"/></g>
+  <g class="w2"><path d="M0 66 Q100.0 56 200.0 66 Q300.0 76 400.0 66 Q500.0 56 600.0 66 Q700.0 76 800.0 66 Q900.0 56 1000.0 66 Q1100.0 76 1200.0 66 Q1300.0 56 1400.0 66 Q1500.0 76 1600.0 66 V150 H0 Z" fill="url(#fw2)"/>
+    <path d="M0 66 Q100.0 56 200.0 66 Q300.0 76 400.0 66 Q500.0 56 600.0 66 Q700.0 76 800.0 66 Q900.0 56 1000.0 66 Q1100.0 76 1200.0 66 Q1300.0 56 1400.0 66 Q1500.0 76 1600.0 66" fill="none" stroke="#03C39A" stroke-opacity=".6" stroke-width="1.5"/></g>
+  <text x="600.0" y="118" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" fill="#9FB6CC">thanks for stopping by <tspan fill="#03C39A">✦</tspan> let's build something people love</text>
+  </g>
+</svg>
