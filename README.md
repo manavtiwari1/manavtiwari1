@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://manavtiwari.in">
-  <img src="./assets/header.svg" alt="Manav Tiwari — Founder & CEO of CVMind. A code editor with his React component next to a live preview of his avatar." width="100%" />
+  <img src="./assets/header-editor.svg" alt="Manav Tiwari — Founder & CEO of CVMind. A code editor with his React component next to a live preview of his avatar." width="100%" />
 </a>
 
 <br />
@@ -150,4 +150,4 @@ Building something in AI, careers or edtech? Want a website shipped? I'm always 
   <a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/Website-manavtiwari.in-03C39A?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0B1B2E" alt="Website" /></a>
 </p>
 
-<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
+<img src="./assets/footer-terminal.svg" alt="Thanks for stopping by" width="100%" />
