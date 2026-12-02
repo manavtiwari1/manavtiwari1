@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://manavtiwari.in">
-  <img src="./assets/header-editor.svg" alt="Manav Tiwari — Founder & CEO of CVMind. A code editor with his React component next to a live preview of his avatar." width="100%" />
+  <img src="./assets/hero.svg" alt="Manav Tiwari — Founder & CEO of CVMind. A code editor with his React component next to a live preview of his avatar." width="100%" />
 </a>
 
 <br />
@@ -37,21 +37,21 @@ const manav = {
 
 <br />
 
-## 🚀 Now building — [CVMind](https://www.cvmind.in)
+## Now building — [CVMind](https://www.cvmind.in)
 
 > **Tell it the job you want. CVMind builds the resume.**
 > An AI career platform for students and job seekers — from your first resume to the application you send.
 
 | Feature | What it does |
 |:--|:--|
-| 🎓 **[Learn with Leo](https://www.cvmind.in/ai-tutor)** ![new](https://img.shields.io/badge/new-03C39A?style=flat-square) | AI tutor for DSA & placement prep — Leo explains one topic out loud while drawing the code and diagrams live, with quick checkpoints. 1 free lesson a day |
-| 🎤 **Interview Prep** | Practise what you just learned before the real interview |
-| ✨ **Leo, the AI assistant** | Ask in plain language — Leo scores your resume, tailors it to a job post, writes the cover letter and finds openings |
-| 📊 **Free ATS resume checker** | Instant 0–100 score with keyword gaps, formatting issues and AI fix suggestions |
-| 🛠️ **AI Fix Resume** | Rewrites your resume with the fixes, lets you polish it in the in-app editor, then download PDF / DOCX |
-| 🎯 **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every job description |
-| ✉️ **Cover letters & 🔎 Job Finder** | Everything you need to actually hit "apply" |
-| 📰 **Career blog** | Guides on ATS resumes, keywords, interview answers, fresher tips and LinkedIn |
+| **[Learn with Leo](https://www.cvmind.in/ai-tutor)** ![new](https://img.shields.io/badge/new-03C39A?style=flat-square) | AI tutor for DSA & placement prep — Leo explains one topic out loud while drawing the code and diagrams live, with quick checkpoints. 1 free lesson a day |
+| **Interview Prep** | Practise what you just learned before the real interview |
+| **Leo, the AI assistant** | Ask in plain language — Leo scores your resume, tailors it to a job post, writes the cover letter and finds openings |
+| **Free ATS resume checker** | Instant 0–100 score with keyword gaps, formatting issues and AI fix suggestions |
+| **AI Fix Resume** | Rewrites your resume with the fixes, lets you polish it in the in-app editor, then download PDF / DOCX |
+| **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every job description |
+| **Cover letters & Job Finder** | Everything you need to actually hit "apply" |
+| **Career blog** | Guides on ATS resumes, keywords, interview answers, fresher tips and LinkedIn |
 
 <p align="center">
   <a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/Try_CVMind_free-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind free" /></a>
@@ -59,7 +59,7 @@ const manav = {
 
 <br />
 
-## 🛠️ Tech stack
+## Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,threejs,nodejs,express,mongodb,supabase,sqlite&perline=12" alt="Web stack" />
@@ -79,13 +79,13 @@ const manav = {
 
 <br />
 
-## 🧩 Featured builds
+## Featured builds
 
 <table>
 <tr>
 <td colspan="2" valign="top">
 
-### 🧠 [CVMind](https://www.cvmind.in)
+### [CVMind](https://www.cvmind.in)
 AI career platform — ATS scoring, resume tailoring, cover letters, job search and now **Learn with Leo**, an AI tutor that teaches DSA while it draws.
 
 `Generative AI` `SaaS` `EdTech` `Founder`
@@ -95,7 +95,7 @@ AI career platform — ATS scoring, resume tailoring, cover letters, job search 
 <tr>
 <td width="50%" valign="top">
 
-### 🌌 [Code with Manav](https://manavtiwari.in)
+### [Code with Manav](https://manavtiwari.in)
 My portfolio — a dark sci-fi Three.js experience with a React admin panel on MongoDB Atlas.
 
 `React` `Three.js` `MongoDB Atlas`
@@ -103,7 +103,7 @@ My portfolio — a dark sci-fi Three.js experience with a React admin panel on M
 </td>
 <td width="50%" valign="top">
 
-### 🎧 [Playlist Porter](https://github.com/manavtiwari1/claude-music-skills)
+### [Playlist Porter](https://github.com/manavtiwari1/claude-music-skills)
 Open-source Claude skills that move songs from YouTube & Spotify into Apple Music and Spotify playlists — no duplicates, original versions.
 
 `Claude Skills` `Automation` `Open source`
@@ -112,11 +112,11 @@ Open-source Claude skills that move songs from YouTube & Spotify into Apple Musi
 </tr>
 </table>
 
-<sub>🎨 Also shipped: websites for Shivaji College's cultural committee and fest, plus client sites for local businesses.</sub>
+<sub>Also shipped: websites for Shivaji College's cultural committee and fest, plus client sites for local businesses.</sub>
 
 <br />
 
-## 📊 GitHub at a glance
+## GitHub at a glance
 
 <p align="center">
   <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
@@ -132,15 +132,15 @@ Open-source Claude skills that move songs from YouTube & Spotify into Apple Musi
 
 <br />
 
-## 📜 Certifications
+## Certifications
 
-- 🤖 Artificial Intelligence & Prompt Engineering
-- 🌐 Full Stack Website Development
-- 📈 Data Science
+- Artificial Intelligence & Prompt Engineering
+- Full Stack Website Development
+- Data Science
 
 <br />
 
-## 🤝 Let's connect
+## Let's connect
 
 Building something in AI, careers or edtech? Want a website shipped? I'm always up for a chat.
 
