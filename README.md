@@ -24,7 +24,7 @@ const manav = {
   studying:  "B.Sc. (Hons) Computer Science — Shivaji College, University of Delhi",
   creates:   "Code with Manav — dev content & tutorials",
   stack: {
-    frontend: ["React", "JavaScript", "Three.js", "Vite"],
+    frontend: ["React", "TypeScript", "JavaScript", "Three.js"],
     backend:  ["Node.js", "Express", "Python", "Flask"],
     data:     ["MongoDB", "Supabase", "SQLite"],
     ai:       ["Claude API", "Generative AI", "OpenCV"],
@@ -59,7 +59,7 @@ const manav = {
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,vite,threejs,nodejs,express,mongodb,supabase,sqlite&perline=11" alt="Web stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,threejs,nodejs,express,mongodb,supabase,sqlite&perline=12" alt="Web stack" />
   <br />
   <img src="https://skillicons.dev/icons?i=py,flask,opencv,cpp,c,git,github,vercel,vscode,latex,ps,pr&perline=12" alt="Languages and tools" />
 </p>
