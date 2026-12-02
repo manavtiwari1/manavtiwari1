@@ -1,109 +1,176 @@
+<div align="center">
 
-# Hi 👋, I'm Manav Tiwari
-### 🚀 Full-Stack Developer | AI Enthusiast | Data Science Learner
+<a href="https://manavtiwari.in">
+  <img src="./assets/header.svg" alt="Manav Tiwari — Founder & CEO of CVMind · full-stack & AI developer" width="100%" />
+</a>
+
+<br />
+
+<a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/CVMind-Try_it_live-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind" /></a>
+<a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/Portfolio-manavtiwari.in-03C39A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1B2E" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoColor=white&labelColor=0B1B2E" alt="LinkedIn" /></a>
+<a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1B2E" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=manavtiwari1&label=Profile%20views&color=03C39A&style=for-the-badge" alt="Profile views" />
+
+</div>
+
+<br />
+
+## `$ whoami`
+
+```js
+const manav = {
+  role:      "Founder & CEO @ CVMind",
+  studying:  "B.Sc. (Hons) Computer Science — Shivaji College, University of Delhi",
+  creates:   "Code with Manav — dev content & tutorials",
+  stack: {
+    frontend: ["React", "TypeScript", "JavaScript", "Three.js"],
+    backend:  ["Node.js", "Express", "Python", "Flask"],
+    data:     ["MongoDB", "Supabase", "SQLite"],
+    ai:       ["Claude API", "Generative AI", "OpenCV"],
+    analytics:["Power BI", "Tableau", "Advanced Excel"],
+  },
+  learning:  ["Machine Learning", "System Design", "Cloud", "Multi-agent AI"],
+  motto:     "Build AI that helps people grow their careers and skills.",
+};
+```
+
+<br />
+
+## 🚀 Now building — [CVMind](https://www.cvmind.in)
+
+> **Tell it the job you want. CVMind builds the resume.**
+> An AI career platform for students and job seekers — from your first resume to the application you send.
+
+| Feature | What it does |
+|:--|:--|
+| ✨ **Leo, the AI assistant** | Ask in plain language — Leo scores your resume, tailors it to a job post, writes the cover letter and finds openings |
+| 📊 **Free ATS resume score** | Compatibility score, keyword gaps, formatting issues and AI fix suggestions |
+| 🛠️ **AI Fix Resume** | Applies the fixes for you, then export to PDF / DOCX or keep editing in-app |
+| 🎯 **Resume Builder & Tailor** | ATS-friendly templates and a tuned version for every application |
+| ✉️ **Cover letters & 🔎 Job Finder** | Everything you need to actually hit "apply" |
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Generative+AI+Enthusiast;Data+Science+Learner;Building+CVMind+AI&center=true&width=600&height=50">
+  <a href="https://www.cvmind.in"><img src="https://img.shields.io/badge/Try_CVMind_free-03C39A?style=for-the-badge&labelColor=0B1B2E" alt="Try CVMind free" /></a>
 </p>
 
----
+<br />
 
-## 👨‍💻 About Me
+## 🛠️ Tech stack
 
-🎓 B.Sc. Computer Science (Hons.) Student at Shivaji College, University of Delhi
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,threejs,nodejs,express,mongodb,supabase,sqlite&perline=12" alt="Web stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=py,flask,opencv,cpp,c,git,github,vercel,vscode,latex,ps,pr&perline=12" alt="Languages and tools" />
+</p>
 
-💡 Passionate about:
-- Full-Stack Development
-- Artificial Intelligence & Generative AI
-- Data Science & Analytics
-- Building Real-World Software Products
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Generative_AI-03C39A?style=flat-square&logoColor=white" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Tally_Prime-1F4E79?style=flat-square" alt="Tally Prime" />
+</p>
 
-🚀 Founder & Developer of **CVMind AI** — an AI-powered platform for Resume Analysis, ATS Scoring, Interview Preparation, Resume Tailoring, and Resume Building.
+<br />
 
-📈 Currently learning:
-- Advanced Full Stack Development
-- Machine Learning
-- System Design
-- Cloud Technologies
+## 🧩 Featured builds
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🛠️ Tech Stack
+### 🧠 [CVMind](https://www.cvmind.in)
+AI career platform — ATS scoring, resume tailoring, cover letters and job search, all guided by Leo.
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+`Generative AI` `SaaS` `Founder`
 
-### Web Development
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### Data Science & Analytics
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+### 🌌 [Code with Manav](https://manavtiwari.in)
+My portfolio — a dark sci-fi Three.js experience with a React admin panel on MongoDB Atlas.
 
-### Tools & Software
-- Git & GitHub
-- Canva
-- Adobe Photoshop
-- Premiere Pro
-- Microsoft Office Suite
-- Tally Prime Gold
-- Generative AI Tools
+`React` `Three.js` `MongoDB Atlas`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## 🚀 Featured Projects
+### 🎧 [Playlist Porter](https://github.com/manavtiwari1/claude-music-skills)
+Open-source Claude skills that move songs from YouTube & Spotify into Apple Music and Spotify playlists — no duplicates, original versions.
 
-### 🤖 CVMind AI
-AI-powered Resume Ecosystem featuring:
+`Claude Skills` `Automation` `Open source`
 
-✅ ATS Resume Analyzer  
-✅ Resume Builder  
-✅ Resume Tailor AI  
-✅ Smart Interview Preparation  
-✅ AI Resume Scoring  
-✅ Resume Draft Management  
+</td>
+<td width="50%" valign="top">
 
-🔗 Website: https://cv-mind-ai.vercel.app/
+### 📚 AI Study Assistant
+An AI-powered study companion built on the Claude API.
 
----
+`React` `Vite` `Node.js` `MongoDB` `Claude API`
 
-### 🌐 Personal Portfolio Website
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-A Full-Stack Portfolio showcasing:
-- Projects
-- Skills
-- Achievements
-- Professional Journey
+### 👁️ Face-Recognition Attendance
+Automated attendance that recognises faces and logs them — no roll call needed.
 
- 🔗 Website: https://manavtiwari.in
+`Python` `Flask` `OpenCV` `SQLite`
 
----
+</td>
+<td width="50%" valign="top">
 
-## 📚 Certifications
+### 🖋️ InkCV
+A resume builder with a live A4 preview, three templates and auto-save in the browser.
 
-- Artificial Intelligence & Prompt Engineering
-- Full Stack Website Development
-- Data Science
+`JavaScript` `localStorage`
 
----
+</td>
+</tr>
+</table>
 
-## 📫 Connect With Me
+<sub>🎨 Also shipped: websites for Shivaji College's cultural committee and fest, plus client sites for local businesses.</sub>
 
-📧 Email: tiwarimanav118@gmail.com
+<br />
 
-💼 LinkedIn: https://www.linkedin.com/in/manav-tiwari-0185651b2/
+## 📊 GitHub at a glance
 
-🌐 CVMind AI: https://cv-mind-ai.vercel.app/
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="170" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="170" />
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img src="./profile/snake.svg" alt="Contribution graph being eaten by a snake" width="100%" />
+  </picture>
+</p>
 
-### ✨ Motto
+<br />
 
-> "Building AI-powered solutions that help people grow their careers and skills."
+## 📜 Certifications
+
+- 🤖 Artificial Intelligence & Prompt Engineering
+- 🌐 Full Stack Website Development
+- 📈 Data Science
+
+<br />
+
+## 🤝 Let's connect
+
+Building something in AI, careers or edtech? Want a website shipped? I'm always up for a chat.
+
+<p>
+  <a href="https://www.linkedin.com/in/manav-tiwari-0185651b2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tiwarimanav118@gmail.com"><img src="https://img.shields.io/badge/tiwarimanav118@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://manavtiwari.in"><img src="https://img.shields.io/badge/manavtiwari.in-0B1B2E?style=for-the-badge&logo=googlechrome&logoColor=03C39A" alt="Website" /></a>
+</p>
+
+<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
